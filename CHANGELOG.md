@@ -1,5 +1,13 @@
 # 版本记录
 
+## Sunny 1.3.2 /126
+
+- 「设置 → 关于」显示 App 备案号 **京ICP备2026077677号-2A**。点按备案号可打开工信部查询页。
+- 改善首页冷启动。Banner 图片加载期间使用当前主题底色，图片就绪后显示羽化蒙版，动态取色等待首张有效图片。
+- 沿用现有安装包身份和签名，可从 1.3.1 覆盖升级。
+
+[发行说明](https://github.com/xudong7587/SunnyTV-releases/releases/tag/v1.3.2) · [下载最新版](https://github.com/xudong7587/SunnyTV-releases/releases/latest) · [解码组件源码与许可](source/v1.3.2/README.md)
+
 ## Sunny 1.3.1 /125
 
 - 手机连续播放剧集时，手动滑动调节的亮度和音量会延续到下一集，退出播放后恢复手机原有设置。
