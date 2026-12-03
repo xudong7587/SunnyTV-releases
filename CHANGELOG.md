@@ -1,5 +1,13 @@
 # 版本记录
 
+## Sunny 1.3.4 /128
+
+- 首次进入本版时显示隐私说明和完整政策入口。同意后才初始化媒体配置、连接已有媒体来源或检查更新。选择不同意会退出，本次选择同意的政策版本仅保存在设备上。
+- 手机竖屏和电视横屏都可阅读首次启动的隐私说明。「设置 → 关于 → Sunny 隐私政策」可以离线阅读完整政策，官网也提供公开政策页面。
+- 沿用正式包名 `fun.dunn.sunnytv` 和原发行证书，从 1.3.3 覆盖安装可保留已有设置。
+
+[发行说明](https://github.com/xudong7587/SunnyTV-releases/releases/tag/v1.3.4) · [下载最新版](https://github.com/xudong7587/SunnyTV-releases/releases/latest) · [官网隐私政策](https://sunnytv.dunn.fun/privacy.html) · [解码组件源码与许可](source/v1.3.4/README.md)
+
 ## Sunny 1.3.3 /127
 
 - 正式 Android 包名改为 `fun.dunn.sunnytv`，沿用原发行证书。旧版可以和新版并装，两版各自保存媒体来源和本地设置。
