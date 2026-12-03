@@ -1,5 +1,16 @@
 # 版本记录
 
+## Sunny 1.3.5 /129
+
+- 手机首次启动的隐私提示和完整政策采用 SunnyUI 液态玻璃与标准圆角。「设置 → 关于 → Sunny 隐私政策」支持离线阅读。
+- 电视页横屏搜索时，左侧约三分之一显示字母、数字、退格和清除键，右侧显示输入框与频道结果。
+- 绿联云移至首次连接和「添加新源」列表的首位。
+- 默认开启动态取色，来源为「Banner 背景海报」，样式为「忠实 · Fidelity」。已保存的动态取色偏好继续生效。
+- 暂时隐藏「媒体来源」中的 CloudDrive2 新增入口。已有连接可以继续使用和编辑。
+- 沿用正式包名 `fun.dunn.sunnytv` 和原发行证书，从 1.3.3 或 1.3.4 覆盖升级时保留应用设置。
+
+[发行说明](https://github.com/xudong7587/SunnyTV-releases/releases/tag/v1.3.5) · [下载最新版](https://github.com/xudong7587/SunnyTV-releases/releases/latest) · [官网隐私政策](https://sunnytv.dunn.fun/privacy.html) · [解码组件源码与许可](source/v1.3.5/README.md)
+
 ## Sunny 1.3.4 /128
 
 - 首次进入本版时显示隐私说明和完整政策入口。同意后才初始化媒体配置、连接已有媒体来源或检查更新。选择不同意会退出，本次选择同意的政策版本仅保存在设备上。

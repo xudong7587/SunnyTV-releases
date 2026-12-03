@@ -6,11 +6,15 @@
 
 让自己的片库，好看，也好用。Sunny 是适用于 Android TV、手机和平板的原生影音客户端：连接自己的媒体服务，在同一套界面浏览收藏、挑选影片、接着上次的进度看。
 
-**当前版本：1.3.4** · 16 种质感 · 4 套图标 · 自由蒙版 · 一镜到底
+**当前版本：1.3.5** · 16 种质感 · 4 套图标 · 自由蒙版 · 一镜到底
 
 [下载最新版 APK](https://github.com/xudong7587/SunnyTV-releases/releases/latest) · [官方网站](https://sunnytv.dunn.fun/) · [版本记录](https://github.com/xudong7587/SunnyTV-releases/releases) · [问题反馈](https://github.com/xudong7587/SunnyTV-releases/issues) · [请作者喝杯咖啡](#support)
 
-Sunny 1.3.4 在首次启动本版时展示隐私说明，手机竖屏和电视横屏都可阅读。选择同意后才初始化媒体配置、连接已有媒体来源或检查更新。在「设置 → 关于 → Sunny 隐私政策」可以离线阅读完整政策。[官网隐私政策](https://sunnytv.dunn.fun/privacy.html)
+Sunny 1.3.5 优化手机隐私提示和完整政策的阅读界面，采用 SunnyUI 液态玻璃与标准圆角。在「设置 → 关于 → Sunny 隐私政策」可以离线查阅。[官网隐私政策](https://sunnytv.dunn.fun/privacy.html)
+
+电视页横屏搜索时，字母、数字、退格和清除键位于左侧约三分之一，输入框和频道结果位于右侧。CloudDrive2 新增入口暂时隐藏，已有连接可以继续使用和编辑。
+
+绿联云排在首次连接和「添加新源」列表的首位。默认开启动态取色，使用「Banner 背景海报」作为来源，样式为「忠实 · Fidelity」。已保存的取色偏好继续生效。
 
 [官网下载](https://sunnytv.dunn.fun/) · [夸克永久分享](https://pan.quark.cn/s/cee02cdf73fe)
 
@@ -72,13 +76,13 @@ Sunny 1.3.4 在首次启动本版时展示隐私说明，手机竖屏和电视�
 2. 打开[最新版下载页](https://github.com/xudong7587/SunnyTV-releases/releases/latest)，在 Assets 中下载 `.apk` 文件。
 3. 按系统提示允许该安装来源，安装后添加自己的媒体服务或频道列表。
 
-**从 1.3.3 升级**时，官方签名 APK 可以覆盖安装，保留应用设置。1.3.2 及更早版本使用旧包名，与 1.3.4 可以并装。请在新应用中重新添加媒体来源并配置本地设置。
+**从 1.3.3 或 1.3.4 升级**时，官方签名 APK 可以覆盖安装，保留应用设置。1.3.2 及更早版本使用旧包名，与 1.3.5 可以并装。请在新应用中重新添加媒体来源并配置本地设置。
 
 每个版本提供三个附件：APK 安装包、`BUILD_INFO.txt` 版本信息、`SHA256SUMS.txt` 校验文件。GitHub 自动显示的 Source code 压缩包不包含应用源码，请下载 APK。
 
 ## 解码组件源码与许可
 
-Sunny 沿用按公开接口重写的 Apache-2.0 视频软解适配。音视频共用 LGPL 3.0 或更新版本的 FFmpeg 库。Android 主程序以 APK 形式提供。[查看 1.3.4 解码器源码、许可和 FFmpeg 换库说明](source/v1.3.4/README.md)。
+Sunny 沿用按公开接口重写的 Apache-2.0 视频软解适配。音视频共用 LGPL 3.0 或更新版本的 FFmpeg 库。Android 主程序以 APK 形式提供。[查看 1.3.5 解码器源码、许可和 FFmpeg 换库说明](source/v1.3.5/README.md)。
 
 [1.2.2 解码组件源码与许可](source/v1.2.2/README.md)仍可查阅，其公开资料覆盖解码组件。
 
