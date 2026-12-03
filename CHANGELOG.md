@@ -1,5 +1,13 @@
 # 版本记录
 
+## Sunny 1.3.3 /127
+
+- 正式 Android 包名改为 `fun.dunn.sunnytv`，沿用原发行证书。旧版可以和新版并装，两版各自保存媒体来源和本地设置。
+- 横屏把字母和数字快捷键放在左侧约三分之一宽度，维持原尺寸和形状。右上搜索输入框与按钮对齐，结果在下方。
+- 竖屏保留原有布局，输入框和搜索按钮对齐。
+
+[发行说明](https://github.com/xudong7587/SunnyTV-releases/releases/tag/v1.3.3) · [下载最新版](https://github.com/xudong7587/SunnyTV-releases/releases/latest) · [解码组件源码与许可](source/v1.3.3/README.md)
+
 ## Sunny 1.3.2 /126
 
 - 「设置 → 关于」显示 App 备案号 **京ICP备2026077677号-2A**。点按备案号可打开工信部查询页。
