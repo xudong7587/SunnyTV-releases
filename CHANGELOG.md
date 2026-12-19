@@ -1,5 +1,16 @@
 # 版本记录
 
+## Sunny 1.3.11 /135
+
+**GitHub 提供 Sunny 直装版。** 直装版 1.3.11 仅与 vivo 专版同步版本号，播放功能和操作沿用 1.3.10。
+
+- **直装版**由官网、GitHub 和夸克提供，保留「设置 → 关于 → 检查更新」。安装包不含 vivo 推送 SDK，也没有「Sunny 公告」入口。
+- **vivo 专版**通过应用商店更新，新增可选的「Sunny 公告」，默认关闭。在「设置 → 关于 → Sunny 公告」中确认订阅并允许通知后，即可在支持的设备上接收公告。随时可在同一位置退订。关闭公告不影响浏览和播放。
+
+两版均为 Android 1.3.11（135），使用相同包名 `fun.dunn.sunnytv` 和原签名。使用相同签名的 1.3.3 至 1.3.10 可直接覆盖升级。1.3.2 及更早版本使用旧包名，请重新下载安装并在新版中添加媒体来源。
+
+[发行说明](https://github.com/xudong7587/SunnyTV-releases/releases/tag/v1.3.11) · [官方网站](https://sunnytv.dunn.fun/) · [解码组件源码、许可与换库说明](https://github.com/xudong7587/SunnyTV-releases/blob/main/source/v1.3.11/README.md)
+
 ## Sunny 1.3.10 /134
 
 全屏点播时，收起控制栏即可使用以下快捷键。
