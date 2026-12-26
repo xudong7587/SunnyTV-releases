@@ -2,7 +2,7 @@
 
 # Sunny
 
-[Docker 浏览器版 0.1.12 部署说明](docker/README.md) · [Compose 文件](docker/compose.yaml)（需私有镜像读取权限）
+[Docker 版 · 使用 Compose 部署](docker/README.md)
 
 **精致入眼，流畅入戏。**
 
