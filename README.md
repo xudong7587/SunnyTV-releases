@@ -2,7 +2,7 @@
 
 # Sunny
 
-[Docker 版 · 使用 Compose 部署](docker/README.md)
+[Docker 浏览器版 0.1.12 · 使用 Compose 部署](docker/README.md) · [下载 Compose 文件](docker/docker-compose.yaml)
 
 **精致入眼，流畅入戏。**
 
@@ -10,7 +10,7 @@
 
 优化电视顶部玻璃导航和慢速整屏滑动。
 
-**当前版本 1.3.15** · 16 种质感 · 4 套图标 · 自由蒙版 · 一镜到底
+**Android 当前版本 1.3.15** · 16 种质感 · 4 套图标 · 自由蒙版 · 一镜到底
 
 [下载最新版 APK](https://github.com/xudong7587/SunnyTV-releases/releases/latest) · [官方网站](https://sunnytv.dunn.fun/) · [版本记录](https://github.com/xudong7587/SunnyTV-releases/releases) · [问题反馈](https://github.com/xudong7587/SunnyTV-releases/issues) · [请作者喝杯咖啡](#support)
 
