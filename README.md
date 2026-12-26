@@ -2,6 +2,8 @@
 
 # Sunny
 
+[Docker 浏览器版 0.1.12 部署说明](docker/README.md) · [Compose 文件](docker/compose.yaml)（需私有镜像读取权限）
+
 **精致入眼，流畅入戏。**
 
 让自己的片库，好看，也好用。Sunny 是适用于 Android TV、手机和平板的原生影音客户端：连接自己的媒体服务，在同一套界面浏览收藏、挑选影片、接着上次的进度看。
