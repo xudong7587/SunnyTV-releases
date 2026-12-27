@@ -5,20 +5,7 @@ services:
     ports:
       - "${SUNNY_PORT:-8090}:8090"
     environment:
-      SUNNY_PASSWORD: "${SUNNY_PASSWORD:-}"
-    entrypoint:
-      - /bin/sh
-      - -ec
-      - |
-        if [ -z "$$SUNNY_PASSWORD" ]; then
-          umask 077
-          if [ ! -s /data/.web-password ]; then
-            head -c 18 /dev/urandom | base64 > /data/.web-password
-          fi
-          SUNNY_PASSWORD=$$(cat /data/.web-password)
-          export SUNNY_PASSWORD
-        fi
-        exec /usr/local/bin/sunnytv
+      SUNNY_PASSWORD: ""  # 在引号内填写自己的登录密码，至少 8 位。密码中的每个 $ 请写成 $$
     volumes:
       - sunnytv-data:/data
     read_only: true
