@@ -2,6 +2,8 @@
 
 # Sunny
 
+[Windows 安装版 0.1.13 · x64](windows/README.md)
+
 [Docker 浏览器版 0.1.12 · 使用 Compose 部署](docker/README.md) · [下载 Compose 文件](docker/docker-compose.yaml)
 
 **精致入眼，流畅入戏。**
